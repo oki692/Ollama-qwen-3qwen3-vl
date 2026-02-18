@@ -10,8 +10,8 @@ until curl -s http://localhost:11434/api/tags > /dev/null 2>&1; do
   sleep 1
 done
 
-echo "Pulling r1-1776:70b model..."
-ollama pull r1-1776:70b
+echo "Pulling qwen3-vl:2b model..."
+ollama pull qwen3-vl:2b
 
 # Automatycznie pobierz publiczny endpoint z Fly.io metadata
 FLY_APP_NAME="${FLY_APP_NAME:-ollama-r1-1776}"
